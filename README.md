@@ -49,8 +49,6 @@ Le réseau WAN commun est 192.168.254.0/24.
 
 ## Règles de flux
 
-> ⚠️ **À VÉRIFIER avant de publier** : ces règles sont déduites du schéma et de la description du projet. Compare-les avec tes règles pfSense réelles, corrige les ports, puis supprime ce bloc.
-
 Principe : tout ce qui n'est pas explicitement autorisé est bloqué.
 
 | Source | Destination | Autorisé | Détail |
@@ -77,7 +75,3 @@ Principe : tout ce qui n'est pas explicitement autorisé est bloqué.
 | Filtrage web | SquidGuard | Bloque l'accès à des catégories de sites |
 | Blocage géographique | pfBlockerNG | Bloque les adresses IP de certains pays |
 | Virtualisation | Proxmox | Héberge toutes les machines virtuelles |
-
-## Limites
-
-Marseille n'a qu'un seul pare-feu : si pfSense 3 tombe, le site est coupé. Une redondance comme celle de Paris serait l'amélioration naturelle.
