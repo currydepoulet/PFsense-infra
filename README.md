@@ -17,7 +17,7 @@ Construire un réseau d'entreprise réaliste et le sécuriser à chaque niveau :
 
 ## Architecture
 
-![Schéma réseau Paris et Marseille](images/2025-10-16_16-43_1-2.png)
+![Schéma réseau Paris et Marseille](2025-10-16_16-43_1-2.png)
 
 **Site de Paris**
 - Deux pare-feu, **pfSense 1** et **pfSense 2**, en haute disponibilité. Ils se synchronisent par un lien dédié (réseau HA) grâce à **pfsync** : si l'un tombe, l'autre prend le relais sans perdre les connexions en cours.
